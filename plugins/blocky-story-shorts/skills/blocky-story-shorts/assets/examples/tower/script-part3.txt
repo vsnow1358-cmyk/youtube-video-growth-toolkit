@@ -1,0 +1,21 @@
+NIA: Our grandmother has been gone for forty years. So why was she calling us?
+PAUSE: 0.5
+VOICE: Little bird, I'm so cold. Open the door.
+PAUSE: 0.4
+NIA: Don't answer it, Pim.
+PAUSE: 2.4
+BEAST: Kora ven tal!
+PAUSE: 0.4
+NIA: We're trying!
+PAUSE: 9.4
+NIA: Wake up! You're a lock! Hold the door!
+PAUSE: 5.2
+NIA: We were winning. Then I looked back.
+PAUSE: 0.8
+PIM: Nia, it's really her. She knows my name.
+PAUSE: 0.35
+NIA: Pim, no!
+PAUSE: 4.4
+PIM: I'm fine. Let's go home.
+PAUSE: 1.6
+NIA: He took my hand. His was freezing.

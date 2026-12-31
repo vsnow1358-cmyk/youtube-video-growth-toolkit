@@ -1,0 +1,19 @@
+NIA: One floor left. One door nobody was ever allowed to open.
+PAUSE: 2.2
+RINGER: Kora ven tal!
+PAUSE: 0.5
+NIA: He's with me!
+PAUSE: 11
+NIA: The bell! Drop the bell!
+PAUSE: 6.6
+NIA: The voice stopped. I opened the first door.
+PAUSE: 2.6
+NIA: It was here the whole time.
+PAUSE: 0.9
+PIM: Forty years. It's beautiful.
+PAUSE: 1.5
+NIA: Pim is eight.
+PAUSE: 2.0
+NIA: It will leave as someone you love.
+PAUSE: 3.2
+PIM: Nia? It's dark in here.

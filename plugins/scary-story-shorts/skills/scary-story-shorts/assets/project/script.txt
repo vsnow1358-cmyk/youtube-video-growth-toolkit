@@ -1,0 +1,4 @@
+# One line per voice clip:  SPEAKER: words.   PAUSE: seconds   = silence after the line above (room for a knock or a scare)
+NARRATOR: Never answer the third knock. Last night it knocked twice.
+PAUSE: 1.6
+NARRATOR: Then my mother smiled.

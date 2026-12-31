@@ -1,0 +1,18 @@
+# secrets
+.env
+.env.*
+*.pem
+*.key
+# installed packages and build output
+node_modules/
+__pycache__/
+*.pyc
+render/
+check/
+bundle.js
+*.mp4
+*.wav
+*.zip
+*.plugin
+# private YouTube Studio numbers: this repository is public
+channel.md

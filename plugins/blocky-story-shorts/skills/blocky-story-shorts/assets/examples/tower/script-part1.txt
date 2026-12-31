@@ -1,0 +1,19 @@
+NIA: Everyone climbs the tower to reach the sky. It took my family forty years.
+PAUSE: 0.3
+NIA: My grandmother went first. She never came back. Now it's me and Pim.
+PAUSE: 0.5
+NIA: Every floor is a new world. Every door turns your stomach over. And every guardian shouts the same thing.
+PAUSE: 0.5
+GUARDIAN: Kora ven tal!
+PAUSE: 9.5
+PIM: Nia! Behind you!
+PAUSE: 4.0
+NIA: Move! The sky is behind that door!
+PAUSE: 8.5
+GUARDIAN: Kora... ven... tal.
+PAUSE: 1.4
+NIA: He was crying. I opened it anyway.
+PAUSE: 4.5
+NIA: No sky. Just dirt, and my grandmother's writing. This is the bottom.
+PAUSE: 3.2
+VOICE: Forty years. I thought nobody would come.

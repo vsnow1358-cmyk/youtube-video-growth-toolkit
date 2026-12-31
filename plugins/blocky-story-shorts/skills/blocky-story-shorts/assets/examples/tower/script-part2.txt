@@ -1,0 +1,17 @@
+NIA: We weren't climbing up. Every door had flipped us over. We were going down.
+PAUSE: 0.9
+NIA: Pim, run!
+PAUSE: 8.5
+PIM: Nia, these are the words! Kora ven tal!
+PAUSE: 0.4
+NIA: What does it mean?
+PAUSE: 0.7
+PIM: It means... Please go back.
+PAUSE: 1.2
+NIA: Ninety-nine guardians. They weren't fighting me. They were begging me.
+PAUSE: 13.5
+KEEPER: Each of us... was a lock.
+PAUSE: 1.3
+NIA: And I broke ninety-nine locks.
+PAUSE: 3.4
+VOICE: Nia? Is that you, little bird?

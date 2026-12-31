@@ -1,0 +1,15 @@
+{
+ "title": "Scary starter",
+ "wpm": 250,
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "tail": 1.2,
+ "voices": {"NARRATOR": "TX3LPaxmHKxFdv7VOQHJ"},
+ "captionColors": {"NARRATOR": "FFFFFF"},
+ "names": [],
+ "music": "scary",
+ "musicFile": "scary.wav",
+ "musicLevel": 0.055,
+ "heart": []
+}
